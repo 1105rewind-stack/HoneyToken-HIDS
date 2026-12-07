@@ -1,0 +1,14 @@
+﻿{
+  "environment": "production-us-east-1",
+  "aws_iam_admin": {
+    "access_key_id": "AKIAIOSFODNN7EXAMPLE",
+    "secret_access_key": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+    "region": "us-east-1"
+  },
+  "prod_database": {
+    "host": "prod-rds-cluster.c9akciq32.us-east-1.rds.amazonaws.com",
+    "port": 5432,
+    "username": "db_root_admin",
+    "password": "P@ssw0rd_Pr0d_2026!#Secure"
+  }
+}

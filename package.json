@@ -1,0 +1,10 @@
+{
+  "name": "honeytoken-hids",
+  "version": "1.0.0",
+  "description": "Host-Based Intrusion Detection System using Deception Technology",
+  "main": "daemon.js",
+  "scripts": {
+    "start": "node daemon.js"
+  },
+  "license": "MIT"
+}
